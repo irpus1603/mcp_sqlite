@@ -1,0 +1,17 @@
+{
+  "name": "sqlite-mcp",
+  "version": "1.0.0",
+  "description": "FastMCP Server for SQLite database operations",
+  "type": "module",
+  "scripts": {
+    "start": "python -m sqlite_mcp.server"
+  },
+  "keywords": [
+    "mcp",
+    "sqlite",
+    "fastmcp",
+    "database"
+  ],
+  "author": "",
+  "license": "MIT"
+}
