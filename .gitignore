@@ -38,10 +38,10 @@ env/
 .DS_Store
 
 # Database files
-*.db
-*.sqlite
-*.sqlite3
-data/
+#*.db
+#*.sqlite
+#*.sqlite3
+#data/
 
 # Environment
 .env
